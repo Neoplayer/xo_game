@@ -1,0 +1,1730 @@
+<?xml version="1.0" encoding="utf-8"?>
+<coverage line-rate="0.6644" branch-rate="0.6612" version="1.9" timestamp="1761350407" lines-covered="303" lines-valid="456" branches-covered="82" branches-valid="124">
+  <sources>
+    <source>/Users/neerd/Projects/xo_game/src/XOGame/</source>
+  </sources>
+  <packages>
+    <package name="XOGame" line-rate="0.6644" branch-rate="0.6612" complexity="194">
+      <classes>
+        <class name="XOGame.Program" filename="Program.cs" line-rate="0" branch-rate="1" complexity="2">
+          <methods>
+            <method name="Main" signature="(System.String[])" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="13" hits="0" branch="False" />
+                <line number="14" hits="0" branch="False" />
+                <line number="16" hits="0" branch="False" />
+                <line number="17" hits="0" branch="False" />
+                <line number="18" hits="0" branch="False" />
+                <line number="21" hits="0" branch="False" />
+                <line number="22" hits="0" branch="False" />
+                <line number="23" hits="0" branch="False" />
+                <line number="26" hits="0" branch="False" />
+                <line number="29" hits="0" branch="False" />
+                <line number="30" hits="0" branch="False" />
+                <line number="33" hits="0" branch="False" />
+                <line number="34" hits="0" branch="False" />
+                <line number="35" hits="0" branch="False" />
+                <line number="36" hits="0" branch="False" />
+                <line number="37" hits="0" branch="False" />
+                <line number="39" hits="0" branch="False" />
+                <line number="40" hits="0" branch="False" />
+                <line number="43" hits="0" branch="False" />
+                <line number="44" hits="0" branch="False" />
+                <line number="47" hits="0" branch="False" />
+                <line number="48" hits="0" branch="False" />
+                <line number="49" hits="0" branch="False" />
+                <line number="50" hits="0" branch="False" />
+                <line number="51" hits="0" branch="False" />
+                <line number="53" hits="0" branch="False" />
+                <line number="54" hits="0" branch="False" />
+                <line number="55" hits="0" branch="False" />
+                <line number="56" hits="0" branch="False" />
+                <line number="57" hits="0" branch="False" />
+                <line number="59" hits="0" branch="False" />
+                <line number="60" hits="0" branch="False" />
+                <line number="61" hits="0" branch="False" />
+                <line number="62" hits="0" branch="False" />
+                <line number="63" hits="0" branch="False" />
+                <line number="64" hits="0" branch="False" />
+                <line number="65" hits="0" branch="False" />
+                <line number="66" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="CreateHostBuilder" signature="(System.String[])" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="69" hits="0" branch="False" />
+                <line number="70" hits="0" branch="False" />
+                <line number="71" hits="0" branch="False" />
+                <line number="72" hits="0" branch="False" />
+                <line number="73" hits="0" branch="False" />
+                <line number="74" hits="0" branch="False" />
+                <line number="75" hits="0" branch="False" />
+                <line number="76" hits="0" branch="False" />
+                <line number="77" hits="0" branch="False" />
+                <line number="78" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="13" hits="0" branch="False" />
+            <line number="14" hits="0" branch="False" />
+            <line number="16" hits="0" branch="False" />
+            <line number="17" hits="0" branch="False" />
+            <line number="18" hits="0" branch="False" />
+            <line number="21" hits="0" branch="False" />
+            <line number="22" hits="0" branch="False" />
+            <line number="23" hits="0" branch="False" />
+            <line number="26" hits="0" branch="False" />
+            <line number="29" hits="0" branch="False" />
+            <line number="30" hits="0" branch="False" />
+            <line number="33" hits="0" branch="False" />
+            <line number="34" hits="0" branch="False" />
+            <line number="35" hits="0" branch="False" />
+            <line number="36" hits="0" branch="False" />
+            <line number="37" hits="0" branch="False" />
+            <line number="39" hits="0" branch="False" />
+            <line number="40" hits="0" branch="False" />
+            <line number="43" hits="0" branch="False" />
+            <line number="44" hits="0" branch="False" />
+            <line number="47" hits="0" branch="False" />
+            <line number="48" hits="0" branch="False" />
+            <line number="49" hits="0" branch="False" />
+            <line number="50" hits="0" branch="False" />
+            <line number="51" hits="0" branch="False" />
+            <line number="53" hits="0" branch="False" />
+            <line number="54" hits="0" branch="False" />
+            <line number="55" hits="0" branch="False" />
+            <line number="56" hits="0" branch="False" />
+            <line number="57" hits="0" branch="False" />
+            <line number="59" hits="0" branch="False" />
+            <line number="60" hits="0" branch="False" />
+            <line number="61" hits="0" branch="False" />
+            <line number="62" hits="0" branch="False" />
+            <line number="63" hits="0" branch="False" />
+            <line number="64" hits="0" branch="False" />
+            <line number="65" hits="0" branch="False" />
+            <line number="66" hits="0" branch="False" />
+            <line number="69" hits="0" branch="False" />
+            <line number="70" hits="0" branch="False" />
+            <line number="71" hits="0" branch="False" />
+            <line number="72" hits="0" branch="False" />
+            <line number="73" hits="0" branch="False" />
+            <line number="74" hits="0" branch="False" />
+            <line number="75" hits="0" branch="False" />
+            <line number="76" hits="0" branch="False" />
+            <line number="77" hits="0" branch="False" />
+            <line number="78" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="XOGame.Services.ConsoleWrapper" filename="Services/ConsoleWrapper.cs" line-rate="0" branch-rate="1" complexity="9">
+          <methods>
+            <method name="Write" signature="(System.String)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="12" hits="0" branch="False" />
+                <line number="13" hits="0" branch="False" />
+                <line number="14" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="WriteLine" signature="(System.String)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="17" hits="0" branch="False" />
+                <line number="18" hits="0" branch="False" />
+                <line number="19" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="WriteLine" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="22" hits="0" branch="False" />
+                <line number="23" hits="0" branch="False" />
+                <line number="24" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="ReadLine" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="27" hits="0" branch="False" />
+                <line number="28" hits="0" branch="False" />
+                <line number="29" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="ReadKey" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="32" hits="0" branch="False" />
+                <line number="33" hits="0" branch="False" />
+                <line number="34" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="Clear" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="37" hits="0" branch="False" />
+                <line number="38" hits="0" branch="False" />
+                <line number="39" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="SetTitle" signature="(System.String)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="42" hits="0" branch="False" />
+                <line number="43" hits="0" branch="False" />
+                <line number="44" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="SetForegroundColor" signature="(System.ConsoleColor)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="47" hits="0" branch="False" />
+                <line number="48" hits="0" branch="False" />
+                <line number="49" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="ResetColor" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="52" hits="0" branch="False" />
+                <line number="53" hits="0" branch="False" />
+                <line number="54" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="12" hits="0" branch="False" />
+            <line number="13" hits="0" branch="False" />
+            <line number="14" hits="0" branch="False" />
+            <line number="17" hits="0" branch="False" />
+            <line number="18" hits="0" branch="False" />
+            <line number="19" hits="0" branch="False" />
+            <line number="22" hits="0" branch="False" />
+            <line number="23" hits="0" branch="False" />
+            <line number="24" hits="0" branch="False" />
+            <line number="27" hits="0" branch="False" />
+            <line number="28" hits="0" branch="False" />
+            <line number="29" hits="0" branch="False" />
+            <line number="32" hits="0" branch="False" />
+            <line number="33" hits="0" branch="False" />
+            <line number="34" hits="0" branch="False" />
+            <line number="37" hits="0" branch="False" />
+            <line number="38" hits="0" branch="False" />
+            <line number="39" hits="0" branch="False" />
+            <line number="42" hits="0" branch="False" />
+            <line number="43" hits="0" branch="False" />
+            <line number="44" hits="0" branch="False" />
+            <line number="47" hits="0" branch="False" />
+            <line number="48" hits="0" branch="False" />
+            <line number="49" hits="0" branch="False" />
+            <line number="52" hits="0" branch="False" />
+            <line number="53" hits="0" branch="False" />
+            <line number="54" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="XOGame.Services.DisplayService" filename="Services/DisplayService.cs" line-rate="1" branch-rate="1" complexity="19">
+          <methods>
+            <method name="DisplayBoard" signature="(XOGame.Models.GameBoard)" line-rate="1" branch-rate="1" complexity="4">
+              <lines>
+                <line number="20" hits="1018" branch="False" />
+                <line number="21" hits="1018" branch="False" />
+                <line number="22" hits="1018" branch="False" />
+                <line number="23" hits="1018" branch="False" />
+                <line number="25" hits="8144" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="234" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="26" hits="3054" branch="False" />
+                <line number="27" hits="3054" branch="False" />
+                <line number="28" hits="3054" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="202" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="29" hits="2036" branch="False" />
+                <line number="30" hits="2036" branch="False" />
+                <line number="31" hits="2036" branch="False" />
+                <line number="32" hits="3054" branch="False" />
+                <line number="34" hits="1018" branch="False" />
+                <line number="35" hits="1018" branch="False" />
+              </lines>
+            </method>
+            <method name="DisplayCurrentPlayer" signature="(XOGame.Models.Player)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="38" hits="1009" branch="False" />
+                <line number="39" hits="1009" branch="False" />
+                <line number="40" hits="1009" branch="False" />
+              </lines>
+            </method>
+            <method name="DisplayWelcome" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="43" hits="1004" branch="False" />
+                <line number="44" hits="1004" branch="False" />
+                <line number="45" hits="1004" branch="False" />
+                <line number="46" hits="1004" branch="False" />
+                <line number="47" hits="1004" branch="False" />
+              </lines>
+            </method>
+            <method name="DisplayInstructions" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="50" hits="3" branch="False" />
+                <line number="51" hits="3" branch="False" />
+                <line number="52" hits="3" branch="False" />
+                <line number="53" hits="3" branch="False" />
+                <line number="54" hits="3" branch="False" />
+                <line number="55" hits="3" branch="False" />
+                <line number="56" hits="3" branch="False" />
+                <line number="57" hits="3" branch="False" />
+              </lines>
+            </method>
+            <method name="DisplayMovePrompt" signature="(XOGame.Models.Player)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="60" hits="4" branch="False" />
+                <line number="61" hits="4" branch="False" />
+                <line number="62" hits="4" branch="False" />
+              </lines>
+            </method>
+            <method name="DisplayError" signature="(System.String)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="65" hits="3" branch="False" />
+                <line number="66" hits="3" branch="False" />
+                <line number="67" hits="3" branch="False" />
+                <line number="68" hits="3" branch="False" />
+                <line number="69" hits="3" branch="False" />
+              </lines>
+            </method>
+            <method name="DisplaySuccess" signature="(System.String)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="72" hits="2" branch="False" />
+                <line number="73" hits="2" branch="False" />
+                <line number="74" hits="2" branch="False" />
+                <line number="75" hits="2" branch="False" />
+                <line number="76" hits="2" branch="False" />
+              </lines>
+            </method>
+            <method name="DisplayGameResult" signature="(XOGame.Models.Player,System.Boolean)" line-rate="1" branch-rate="1" complexity="4">
+              <lines>
+                <line number="79" hits="7" branch="False" />
+                <line number="80" hits="7" branch="False" />
+                <line number="81" hits="7" branch="False" />
+                <line number="83" hits="7" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="33" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="84" hits="2" branch="False" />
+                <line number="85" hits="2" branch="False" />
+                <line number="86" hits="2" branch="False" />
+                <line number="87" hits="5" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="62" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="88" hits="5" branch="False" />
+                <line number="89" hits="5" branch="False" />
+                <line number="90" hits="5" branch="False" />
+                <line number="92" hits="7" branch="False" />
+                <line number="93" hits="7" branch="False" />
+                <line number="94" hits="7" branch="False" />
+              </lines>
+            </method>
+            <method name="DisplayPlayAgainPrompt" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="97" hits="3" branch="False" />
+                <line number="98" hits="3" branch="False" />
+                <line number="99" hits="3" branch="False" />
+              </lines>
+            </method>
+            <method name="DisplayGoodbye" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="102" hits="2" branch="False" />
+                <line number="103" hits="2" branch="False" />
+                <line number="104" hits="2" branch="False" />
+                <line number="105" hits="2" branch="False" />
+                <line number="106" hits="2" branch="False" />
+              </lines>
+            </method>
+            <method name="GetSymbolDisplay" signature="(System.Char)" line-rate="1" branch-rate="1" complexity="2">
+              <lines>
+                <line number="109" hits="9162" branch="False" />
+                <line number="110" hits="9162" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="4" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="111" hits="9162" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(XOGame.Contracts.IConsole)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="14" hits="36" branch="False" />
+                <line number="15" hits="36" branch="False" />
+                <line number="16" hits="36" branch="False" />
+                <line number="17" hits="36" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="20" hits="1018" branch="False" />
+            <line number="21" hits="1018" branch="False" />
+            <line number="22" hits="1018" branch="False" />
+            <line number="23" hits="1018" branch="False" />
+            <line number="25" hits="8144" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="234" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="26" hits="3054" branch="False" />
+            <line number="27" hits="3054" branch="False" />
+            <line number="28" hits="3054" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="202" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="29" hits="2036" branch="False" />
+            <line number="30" hits="2036" branch="False" />
+            <line number="31" hits="2036" branch="False" />
+            <line number="32" hits="3054" branch="False" />
+            <line number="34" hits="1018" branch="False" />
+            <line number="35" hits="1018" branch="False" />
+            <line number="38" hits="1009" branch="False" />
+            <line number="39" hits="1009" branch="False" />
+            <line number="40" hits="1009" branch="False" />
+            <line number="43" hits="1004" branch="False" />
+            <line number="44" hits="1004" branch="False" />
+            <line number="45" hits="1004" branch="False" />
+            <line number="46" hits="1004" branch="False" />
+            <line number="47" hits="1004" branch="False" />
+            <line number="50" hits="3" branch="False" />
+            <line number="51" hits="3" branch="False" />
+            <line number="52" hits="3" branch="False" />
+            <line number="53" hits="3" branch="False" />
+            <line number="54" hits="3" branch="False" />
+            <line number="55" hits="3" branch="False" />
+            <line number="56" hits="3" branch="False" />
+            <line number="57" hits="3" branch="False" />
+            <line number="60" hits="4" branch="False" />
+            <line number="61" hits="4" branch="False" />
+            <line number="62" hits="4" branch="False" />
+            <line number="65" hits="3" branch="False" />
+            <line number="66" hits="3" branch="False" />
+            <line number="67" hits="3" branch="False" />
+            <line number="68" hits="3" branch="False" />
+            <line number="69" hits="3" branch="False" />
+            <line number="72" hits="2" branch="False" />
+            <line number="73" hits="2" branch="False" />
+            <line number="74" hits="2" branch="False" />
+            <line number="75" hits="2" branch="False" />
+            <line number="76" hits="2" branch="False" />
+            <line number="79" hits="7" branch="False" />
+            <line number="80" hits="7" branch="False" />
+            <line number="81" hits="7" branch="False" />
+            <line number="83" hits="7" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="33" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="84" hits="2" branch="False" />
+            <line number="85" hits="2" branch="False" />
+            <line number="86" hits="2" branch="False" />
+            <line number="87" hits="5" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="62" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="88" hits="5" branch="False" />
+            <line number="89" hits="5" branch="False" />
+            <line number="90" hits="5" branch="False" />
+            <line number="92" hits="7" branch="False" />
+            <line number="93" hits="7" branch="False" />
+            <line number="94" hits="7" branch="False" />
+            <line number="97" hits="3" branch="False" />
+            <line number="98" hits="3" branch="False" />
+            <line number="99" hits="3" branch="False" />
+            <line number="102" hits="2" branch="False" />
+            <line number="103" hits="2" branch="False" />
+            <line number="104" hits="2" branch="False" />
+            <line number="105" hits="2" branch="False" />
+            <line number="106" hits="2" branch="False" />
+            <line number="109" hits="9162" branch="False" />
+            <line number="110" hits="9162" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="4" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="111" hits="9162" branch="False" />
+            <line number="14" hits="36" branch="False" />
+            <line number="15" hits="36" branch="False" />
+            <line number="16" hits="36" branch="False" />
+            <line number="17" hits="36" branch="False" />
+          </lines>
+        </class>
+        <class name="XOGame.Services.ErrorHandler" filename="Services/ErrorHandler.cs" line-rate="0" branch-rate="1" complexity="6">
+          <methods>
+            <method name="LogError" signature="(System.String)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="18" hits="0" branch="False" />
+                <line number="19" hits="0" branch="False" />
+                <line number="20" hits="0" branch="False" />
+                <line number="21" hits="0" branch="False" />
+                <line number="22" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="LogException" signature="(System.Exception)" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="29" hits="0" branch="False" />
+                <line number="30" hits="0" branch="False" />
+                <line number="31" hits="0" branch="False" />
+                <line number="32" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="GetErrorLogs" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="39" hits="0" branch="False" />
+                <line number="40" hits="0" branch="False" />
+                <line number="41" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="ClearLogs" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="47" hits="0" branch="False" />
+                <line number="48" hits="0" branch="False" />
+                <line number="49" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="HasErrors" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="56" hits="0" branch="False" />
+                <line number="57" hits="0" branch="False" />
+                <line number="58" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="11" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="18" hits="0" branch="False" />
+            <line number="19" hits="0" branch="False" />
+            <line number="20" hits="0" branch="False" />
+            <line number="21" hits="0" branch="False" />
+            <line number="22" hits="0" branch="False" />
+            <line number="29" hits="0" branch="False" />
+            <line number="30" hits="0" branch="False" />
+            <line number="31" hits="0" branch="False" />
+            <line number="32" hits="0" branch="False" />
+            <line number="39" hits="0" branch="False" />
+            <line number="40" hits="0" branch="False" />
+            <line number="41" hits="0" branch="False" />
+            <line number="47" hits="0" branch="False" />
+            <line number="48" hits="0" branch="False" />
+            <line number="49" hits="0" branch="False" />
+            <line number="56" hits="0" branch="False" />
+            <line number="57" hits="0" branch="False" />
+            <line number="58" hits="0" branch="False" />
+            <line number="11" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="XOGame.Services.GameService" filename="Services/GameService.cs" line-rate="0.9129999999999999" branch-rate="0.65" complexity="27">
+          <methods>
+            <method name="StartGame" signature="(System.String,System.String)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="29" hits="46" branch="False" />
+                <line number="31" hits="46" branch="False" />
+                <line number="32" hits="46" branch="False" />
+                <line number="35" hits="46" branch="False" />
+                <line number="36" hits="46" branch="False" />
+                <line number="37" hits="46" branch="False" />
+                <line number="38" hits="46" branch="False" />
+                <line number="39" hits="46" branch="False" />
+                <line number="42" hits="46" branch="False" />
+                <line number="44" hits="46" branch="False" />
+                <line number="45" hits="46" branch="False" />
+              </lines>
+            </method>
+            <method name="MakeMove" signature="(System.Int32,System.Int32)" line-rate="0.8421" branch-rate="0.8332999999999999" complexity="6">
+              <lines>
+                <line number="48" hits="79" branch="False" />
+                <line number="50" hits="79" branch="False" />
+                <line number="51" hits="79" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="32" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="52" hits="3" branch="False" />
+                <line number="53" hits="3" branch="False" />
+                <line number="57" hits="76" branch="False" />
+                <line number="60" hits="76" branch="False" />
+                <line number="61" hits="76" branch="False" />
+                <line number="64" hits="76" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="160" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="65" hits="7" branch="False" />
+                <line number="66" hits="7" branch="False" />
+                <line number="67" hits="7" branch="False" />
+                <line number="71" hits="69" branch="True" condition-coverage="50% (1/2)">
+                  <conditions>
+                    <condition number="249" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="72" hits="0" branch="False" />
+                <line number="73" hits="0" branch="False" />
+                <line number="74" hits="0" branch="False" />
+                <line number="78" hits="69" branch="False" />
+                <line number="80" hits="69" branch="False" />
+                <line number="81" hits="79" branch="False" />
+              </lines>
+            </method>
+            <method name="GetGameState" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="84" hits="21" branch="False" />
+                <line number="85" hits="21" branch="False" />
+                <line number="86" hits="21" branch="False" />
+              </lines>
+            </method>
+            <method name="GetBoard" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="89" hits="7" branch="False" />
+                <line number="90" hits="7" branch="False" />
+                <line number="91" hits="7" branch="False" />
+              </lines>
+            </method>
+            <method name="GetCurrentPlayer" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="94" hits="4" branch="False" />
+                <line number="95" hits="4" branch="False" />
+                <line number="96" hits="4" branch="False" />
+              </lines>
+            </method>
+            <method name="IsGameOver" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="99" hits="1" branch="False" />
+                <line number="100" hits="1" branch="False" />
+                <line number="101" hits="1" branch="False" />
+              </lines>
+            </method>
+            <method name="GetWinner" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="104" hits="0" branch="False" />
+                <line number="105" hits="0" branch="False" />
+                <line number="106" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="ResetGame" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="109" hits="29" branch="False" />
+                <line number="110" hits="29" branch="False" />
+                <line number="111" hits="29" branch="False" />
+                <line number="112" hits="29" branch="False" />
+              </lines>
+            </method>
+            <method name="SwitchPlayer" signature="()" line-rate="1" branch-rate="0.6" complexity="10">
+              <lines>
+                <line number="115" hits="69" branch="False" />
+                <line number="116" hits="69" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="22" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="117" hits="40" branch="False" />
+                <line number="118" hits="40" branch="True" condition-coverage="50% (1/2)">
+                  <conditions>
+                    <condition number="32" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="119" hits="40" branch="True" condition-coverage="50% (1/2)">
+                  <conditions>
+                    <condition number="51" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="120" hits="40" branch="False" />
+                <line number="121" hits="40" branch="False" />
+                <line number="123" hits="29" branch="False" />
+                <line number="124" hits="29" branch="True" condition-coverage="50% (1/2)">
+                  <conditions>
+                    <condition number="92" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="125" hits="29" branch="True" condition-coverage="50% (1/2)">
+                  <conditions>
+                    <condition number="111" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="126" hits="29" branch="False" />
+                <line number="127" hits="29" branch="False" />
+                <line number="128" hits="69" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(XOGame.Contracts.IValidationService,XOGame.Contracts.IWinDetectionService)" line-rate="1" branch-rate="0.5" complexity="4">
+              <lines>
+                <line number="20" hits="22" branch="False" />
+                <line number="21" hits="22" branch="False" />
+                <line number="22" hits="22" branch="True" condition-coverage="50% (1/2)">
+                  <conditions>
+                    <condition number="11" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="23" hits="22" branch="True" condition-coverage="50% (1/2)">
+                  <conditions>
+                    <condition number="33" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="24" hits="22" branch="False" />
+                <line number="25" hits="22" branch="False" />
+                <line number="26" hits="22" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="29" hits="46" branch="False" />
+            <line number="31" hits="46" branch="False" />
+            <line number="32" hits="46" branch="False" />
+            <line number="35" hits="46" branch="False" />
+            <line number="36" hits="46" branch="False" />
+            <line number="37" hits="46" branch="False" />
+            <line number="38" hits="46" branch="False" />
+            <line number="39" hits="46" branch="False" />
+            <line number="42" hits="46" branch="False" />
+            <line number="44" hits="46" branch="False" />
+            <line number="45" hits="46" branch="False" />
+            <line number="48" hits="79" branch="False" />
+            <line number="50" hits="79" branch="False" />
+            <line number="51" hits="79" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="32" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="52" hits="3" branch="False" />
+            <line number="53" hits="3" branch="False" />
+            <line number="57" hits="76" branch="False" />
+            <line number="60" hits="76" branch="False" />
+            <line number="61" hits="76" branch="False" />
+            <line number="64" hits="76" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="160" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="65" hits="7" branch="False" />
+            <line number="66" hits="7" branch="False" />
+            <line number="67" hits="7" branch="False" />
+            <line number="71" hits="69" branch="True" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="249" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="72" hits="0" branch="False" />
+            <line number="73" hits="0" branch="False" />
+            <line number="74" hits="0" branch="False" />
+            <line number="78" hits="69" branch="False" />
+            <line number="80" hits="69" branch="False" />
+            <line number="81" hits="79" branch="False" />
+            <line number="84" hits="21" branch="False" />
+            <line number="85" hits="21" branch="False" />
+            <line number="86" hits="21" branch="False" />
+            <line number="89" hits="7" branch="False" />
+            <line number="90" hits="7" branch="False" />
+            <line number="91" hits="7" branch="False" />
+            <line number="94" hits="4" branch="False" />
+            <line number="95" hits="4" branch="False" />
+            <line number="96" hits="4" branch="False" />
+            <line number="99" hits="1" branch="False" />
+            <line number="100" hits="1" branch="False" />
+            <line number="101" hits="1" branch="False" />
+            <line number="104" hits="0" branch="False" />
+            <line number="105" hits="0" branch="False" />
+            <line number="106" hits="0" branch="False" />
+            <line number="109" hits="29" branch="False" />
+            <line number="110" hits="29" branch="False" />
+            <line number="111" hits="29" branch="False" />
+            <line number="112" hits="29" branch="False" />
+            <line number="115" hits="69" branch="False" />
+            <line number="116" hits="69" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="22" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="117" hits="40" branch="False" />
+            <line number="118" hits="40" branch="True" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="32" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="119" hits="40" branch="True" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="51" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="120" hits="40" branch="False" />
+            <line number="121" hits="40" branch="False" />
+            <line number="123" hits="29" branch="False" />
+            <line number="124" hits="29" branch="True" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="92" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="125" hits="29" branch="True" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="111" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="126" hits="29" branch="False" />
+            <line number="127" hits="29" branch="False" />
+            <line number="128" hits="69" branch="False" />
+            <line number="20" hits="22" branch="False" />
+            <line number="21" hits="22" branch="False" />
+            <line number="22" hits="22" branch="True" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="11" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="23" hits="22" branch="True" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="33" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="24" hits="22" branch="False" />
+            <line number="25" hits="22" branch="False" />
+            <line number="26" hits="22" branch="False" />
+          </lines>
+        </class>
+        <class name="XOGame.Services.ValidationService" filename="Services/ValidationService.cs" line-rate="0.9047" branch-rate="0.9166" complexity="13">
+          <methods>
+            <method name="ValidateMove" signature="(System.Int32,System.Int32,XOGame.Models.GameBoard)" line-rate="1" branch-rate="1" complexity="4">
+              <lines>
+                <line number="13" hits="9125" branch="False" />
+                <line number="15" hits="9125" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="14" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="16" hits="15" branch="False" />
+                <line number="17" hits="15" branch="False" />
+                <line number="21" hits="9110" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="45" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="22" hits="17" branch="False" />
+                <line number="23" hits="17" branch="False" />
+                <line number="26" hits="9093" branch="False" />
+                <line number="27" hits="9125" branch="False" />
+              </lines>
+            </method>
+            <method name="IsValidCoordinate" signature="(System.Int32,System.Int32)" line-rate="1" branch-rate="1" complexity="6">
+              <lines>
+                <line number="30" hits="18287" branch="False" />
+                <line number="31" hits="18287" branch="True" condition-coverage="100% (6/6)">
+                  <conditions>
+                    <condition number="3" type="jump" coverage="100%" />
+                    <condition number="7" type="jump" coverage="100%" />
+                    <condition number="11" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="32" hits="18287" branch="False" />
+              </lines>
+            </method>
+            <method name="IsPositionEmpty" signature="(System.Int32,System.Int32,XOGame.Models.GameBoard)" line-rate="0.6666" branch-rate="0.5" complexity="2">
+              <lines>
+                <line number="35" hits="9118" branch="False" />
+                <line number="36" hits="9118" branch="True" condition-coverage="50% (1/2)">
+                  <conditions>
+                    <condition number="14" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="37" hits="0" branch="False" />
+                <line number="38" hits="0" branch="False" />
+                <line number="41" hits="9118" branch="False" />
+                <line number="42" hits="9118" branch="False" />
+              </lines>
+            </method>
+            <method name="IsGameInPlayingState" signature="(XOGame.Models.GameState)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="45" hits="10" branch="False" />
+                <line number="46" hits="10" branch="False" />
+                <line number="47" hits="10" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="13" hits="9125" branch="False" />
+            <line number="15" hits="9125" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="14" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="16" hits="15" branch="False" />
+            <line number="17" hits="15" branch="False" />
+            <line number="21" hits="9110" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="45" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="22" hits="17" branch="False" />
+            <line number="23" hits="17" branch="False" />
+            <line number="26" hits="9093" branch="False" />
+            <line number="27" hits="9125" branch="False" />
+            <line number="30" hits="18287" branch="False" />
+            <line number="31" hits="18287" branch="True" condition-coverage="100% (6/6)">
+              <conditions>
+                <condition number="3" type="jump" coverage="100%" />
+                <condition number="7" type="jump" coverage="100%" />
+                <condition number="11" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="32" hits="18287" branch="False" />
+            <line number="35" hits="9118" branch="False" />
+            <line number="36" hits="9118" branch="True" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="14" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="37" hits="0" branch="False" />
+            <line number="38" hits="0" branch="False" />
+            <line number="41" hits="9118" branch="False" />
+            <line number="42" hits="9118" branch="False" />
+            <line number="45" hits="10" branch="False" />
+            <line number="46" hits="10" branch="False" />
+            <line number="47" hits="10" branch="False" />
+          </lines>
+        </class>
+        <class name="XOGame.Services.WinDetectionService" filename="Services/WinDetectionService.cs" line-rate="0.431" branch-rate="0.4464" complexity="56">
+          <methods>
+            <method name="CheckForWin" signature="(XOGame.Models.GameBoard,System.Char)" line-rate="0.862" branch-rate="0.8928" complexity="28">
+              <lines>
+                <line number="12" hits="76" branch="False" />
+                <line number="14" hits="582" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="65" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="15" hits="220" branch="False" />
+                <line number="16" hits="220" branch="True" condition-coverage="100% (6/6)">
+                  <conditions>
+                    <condition number="15" type="jump" coverage="100%" />
+                    <condition number="26" type="jump" coverage="100%" />
+                    <condition number="44" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="17" hits="220" branch="False" />
+                <line number="18" hits="220" branch="False" />
+                <line number="19" hits="5" branch="False" />
+                <line number="20" hits="5" branch="False" />
+                <line number="22" hits="215" branch="False" />
+                <line number="25" hits="564" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="139" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="26" hits="213" branch="False" />
+                <line number="27" hits="213" branch="True" condition-coverage="100% (6/6)">
+                  <conditions>
+                    <condition number="83" type="jump" coverage="100%" />
+                    <condition number="95" type="jump" coverage="100%" />
+                    <condition number="116" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="28" hits="213" branch="False" />
+                <line number="29" hits="213" branch="False" />
+                <line number="30" hits="2" branch="False" />
+                <line number="31" hits="2" branch="False" />
+                <line number="33" hits="211" branch="False" />
+                <line number="36" hits="69" branch="True" condition-coverage="66.66% (4/6)">
+                  <conditions>
+                    <condition number="150" type="jump" coverage="100%" />
+                    <condition number="161" type="jump" coverage="50%" />
+                    <condition number="181" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="37" hits="69" branch="False" />
+                <line number="38" hits="69" branch="False" />
+                <line number="39" hits="0" branch="False" />
+                <line number="40" hits="0" branch="False" />
+                <line number="43" hits="69" branch="True" condition-coverage="83.33% (5/6)">
+                  <conditions>
+                    <condition number="197" type="jump" coverage="100%" />
+                    <condition number="208" type="jump" coverage="100%" />
+                    <condition number="228" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="44" hits="69" branch="False" />
+                <line number="45" hits="69" branch="False" />
+                <line number="46" hits="0" branch="False" />
+                <line number="47" hits="0" branch="False" />
+                <line number="50" hits="69" branch="False" />
+                <line number="51" hits="76" branch="False" />
+              </lines>
+            </method>
+            <method name="GetWinningPattern" signature="(XOGame.Models.GameBoard,System.Char)" line-rate="0" branch-rate="0" complexity="28">
+              <lines>
+                <line number="54" hits="0" branch="False" />
+                <line number="56" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="80" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="57" hits="0" branch="False" />
+                <line number="58" hits="0" branch="True" condition-coverage="0% (0/6)">
+                  <conditions>
+                    <condition number="15" type="jump" coverage="0%" />
+                    <condition number="26" type="jump" coverage="0%" />
+                    <condition number="44" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="59" hits="0" branch="False" />
+                <line number="60" hits="0" branch="False" />
+                <line number="61" hits="0" branch="False" />
+                <line number="62" hits="0" branch="False" />
+                <line number="64" hits="0" branch="False" />
+                <line number="67" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="175" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="68" hits="0" branch="False" />
+                <line number="69" hits="0" branch="True" condition-coverage="0% (0/6)">
+                  <conditions>
+                    <condition number="98" type="jump" coverage="0%" />
+                    <condition number="110" type="jump" coverage="0%" />
+                    <condition number="131" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="70" hits="0" branch="False" />
+                <line number="71" hits="0" branch="False" />
+                <line number="72" hits="0" branch="False" />
+                <line number="73" hits="0" branch="False" />
+                <line number="75" hits="0" branch="False" />
+                <line number="78" hits="0" branch="True" condition-coverage="0% (0/6)">
+                  <conditions>
+                    <condition number="186" type="jump" coverage="0%" />
+                    <condition number="197" type="jump" coverage="0%" />
+                    <condition number="217" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="79" hits="0" branch="False" />
+                <line number="80" hits="0" branch="False" />
+                <line number="81" hits="0" branch="False" />
+                <line number="82" hits="0" branch="False" />
+                <line number="85" hits="0" branch="True" condition-coverage="0% (0/6)">
+                  <conditions>
+                    <condition number="248" type="jump" coverage="0%" />
+                    <condition number="259" type="jump" coverage="0%" />
+                    <condition number="279" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="86" hits="0" branch="False" />
+                <line number="87" hits="0" branch="False" />
+                <line number="88" hits="0" branch="False" />
+                <line number="89" hits="0" branch="False" />
+                <line number="92" hits="0" branch="False" />
+                <line number="93" hits="0" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="12" hits="76" branch="False" />
+            <line number="14" hits="582" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="65" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="15" hits="220" branch="False" />
+            <line number="16" hits="220" branch="True" condition-coverage="100% (6/6)">
+              <conditions>
+                <condition number="15" type="jump" coverage="100%" />
+                <condition number="26" type="jump" coverage="100%" />
+                <condition number="44" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="17" hits="220" branch="False" />
+            <line number="18" hits="220" branch="False" />
+            <line number="19" hits="5" branch="False" />
+            <line number="20" hits="5" branch="False" />
+            <line number="22" hits="215" branch="False" />
+            <line number="25" hits="564" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="139" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="26" hits="213" branch="False" />
+            <line number="27" hits="213" branch="True" condition-coverage="100% (6/6)">
+              <conditions>
+                <condition number="83" type="jump" coverage="100%" />
+                <condition number="95" type="jump" coverage="100%" />
+                <condition number="116" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="28" hits="213" branch="False" />
+            <line number="29" hits="213" branch="False" />
+            <line number="30" hits="2" branch="False" />
+            <line number="31" hits="2" branch="False" />
+            <line number="33" hits="211" branch="False" />
+            <line number="36" hits="69" branch="True" condition-coverage="66.66% (4/6)">
+              <conditions>
+                <condition number="150" type="jump" coverage="100%" />
+                <condition number="161" type="jump" coverage="50%" />
+                <condition number="181" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="37" hits="69" branch="False" />
+            <line number="38" hits="69" branch="False" />
+            <line number="39" hits="0" branch="False" />
+            <line number="40" hits="0" branch="False" />
+            <line number="43" hits="69" branch="True" condition-coverage="83.33% (5/6)">
+              <conditions>
+                <condition number="197" type="jump" coverage="100%" />
+                <condition number="208" type="jump" coverage="100%" />
+                <condition number="228" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="44" hits="69" branch="False" />
+            <line number="45" hits="69" branch="False" />
+            <line number="46" hits="0" branch="False" />
+            <line number="47" hits="0" branch="False" />
+            <line number="50" hits="69" branch="False" />
+            <line number="51" hits="76" branch="False" />
+            <line number="54" hits="0" branch="False" />
+            <line number="56" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="80" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="57" hits="0" branch="False" />
+            <line number="58" hits="0" branch="True" condition-coverage="0% (0/6)">
+              <conditions>
+                <condition number="15" type="jump" coverage="0%" />
+                <condition number="26" type="jump" coverage="0%" />
+                <condition number="44" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="59" hits="0" branch="False" />
+            <line number="60" hits="0" branch="False" />
+            <line number="61" hits="0" branch="False" />
+            <line number="62" hits="0" branch="False" />
+            <line number="64" hits="0" branch="False" />
+            <line number="67" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="175" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="68" hits="0" branch="False" />
+            <line number="69" hits="0" branch="True" condition-coverage="0% (0/6)">
+              <conditions>
+                <condition number="98" type="jump" coverage="0%" />
+                <condition number="110" type="jump" coverage="0%" />
+                <condition number="131" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="70" hits="0" branch="False" />
+            <line number="71" hits="0" branch="False" />
+            <line number="72" hits="0" branch="False" />
+            <line number="73" hits="0" branch="False" />
+            <line number="75" hits="0" branch="False" />
+            <line number="78" hits="0" branch="True" condition-coverage="0% (0/6)">
+              <conditions>
+                <condition number="186" type="jump" coverage="0%" />
+                <condition number="197" type="jump" coverage="0%" />
+                <condition number="217" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="79" hits="0" branch="False" />
+            <line number="80" hits="0" branch="False" />
+            <line number="81" hits="0" branch="False" />
+            <line number="82" hits="0" branch="False" />
+            <line number="85" hits="0" branch="True" condition-coverage="0% (0/6)">
+              <conditions>
+                <condition number="248" type="jump" coverage="0%" />
+                <condition number="259" type="jump" coverage="0%" />
+                <condition number="279" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="86" hits="0" branch="False" />
+            <line number="87" hits="0" branch="False" />
+            <line number="88" hits="0" branch="False" />
+            <line number="89" hits="0" branch="False" />
+            <line number="92" hits="0" branch="False" />
+            <line number="93" hits="0" branch="False" />
+          </lines>
+        </class>
+        <class name="XOGame.Models.GameBoard" filename="Models/GameBoard.cs" line-rate="1" branch-rate="1" complexity="19">
+          <methods>
+            <method name="get_Board" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="10" hits="21020" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Size" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="11" hits="1" branch="False" />
+              </lines>
+            </method>
+            <method name="IsEmpty" signature="(System.Int32,System.Int32)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="32" hits="9138" branch="False" />
+                <line number="33" hits="9138" branch="False" />
+                <line number="34" hits="9138" branch="False" />
+              </lines>
+            </method>
+            <method name="PlaceMove" signature="(System.Int32,System.Int32,System.Char)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="43" hits="151" branch="False" />
+                <line number="44" hits="151" branch="False" />
+                <line number="45" hits="151" branch="False" />
+              </lines>
+            </method>
+            <method name="GetSymbol" signature="(System.Int32,System.Int32)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="54" hits="9948" branch="False" />
+                <line number="55" hits="9948" branch="False" />
+                <line number="56" hits="9948" branch="False" />
+              </lines>
+            </method>
+            <method name="IsFull" signature="()" line-rate="1" branch-rate="1" complexity="6">
+              <lines>
+                <line number="63" hits="72" branch="False" />
+                <line number="64" hits="160" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="65" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="65" hits="78" branch="False" />
+                <line number="66" hits="354" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="50" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="67" hits="169" branch="False" />
+                <line number="68" hits="169" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="30" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="69" hits="70" branch="False" />
+                <line number="70" hits="70" branch="False" />
+                <line number="72" hits="99" branch="False" />
+                <line number="73" hits="8" branch="False" />
+                <line number="74" hits="2" branch="False" />
+                <line number="75" hits="72" branch="False" />
+              </lines>
+            </method>
+            <method name="Clear" signature="()" line-rate="1" branch-rate="1" complexity="4">
+              <lines>
+                <line number="81" hits="76" branch="False" />
+                <line number="82" hits="608" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="50" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="83" hits="228" branch="False" />
+                <line number="84" hits="1824" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="37" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="85" hits="684" branch="False" />
+                <line number="86" hits="684" branch="False" />
+                <line number="87" hits="684" branch="False" />
+                <line number="88" hits="228" branch="False" />
+                <line number="89" hits="76" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="()" line-rate="1" branch-rate="1" complexity="4">
+              <lines>
+                <line number="13" hits="93" branch="False" />
+                <line number="14" hits="93" branch="False" />
+                <line number="16" hits="744" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="70" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="17" hits="279" branch="False" />
+                <line number="18" hits="2232" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="57" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="19" hits="837" branch="False" />
+                <line number="20" hits="837" branch="False" />
+                <line number="21" hits="837" branch="False" />
+                <line number="22" hits="279" branch="False" />
+                <line number="23" hits="93" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="10" hits="21020" branch="False" />
+            <line number="11" hits="1" branch="False" />
+            <line number="32" hits="9138" branch="False" />
+            <line number="33" hits="9138" branch="False" />
+            <line number="34" hits="9138" branch="False" />
+            <line number="43" hits="151" branch="False" />
+            <line number="44" hits="151" branch="False" />
+            <line number="45" hits="151" branch="False" />
+            <line number="54" hits="9948" branch="False" />
+            <line number="55" hits="9948" branch="False" />
+            <line number="56" hits="9948" branch="False" />
+            <line number="63" hits="72" branch="False" />
+            <line number="64" hits="160" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="65" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="65" hits="78" branch="False" />
+            <line number="66" hits="354" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="50" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="67" hits="169" branch="False" />
+            <line number="68" hits="169" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="30" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="69" hits="70" branch="False" />
+            <line number="70" hits="70" branch="False" />
+            <line number="72" hits="99" branch="False" />
+            <line number="73" hits="8" branch="False" />
+            <line number="74" hits="2" branch="False" />
+            <line number="75" hits="72" branch="False" />
+            <line number="81" hits="76" branch="False" />
+            <line number="82" hits="608" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="50" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="83" hits="228" branch="False" />
+            <line number="84" hits="1824" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="37" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="85" hits="684" branch="False" />
+            <line number="86" hits="684" branch="False" />
+            <line number="87" hits="684" branch="False" />
+            <line number="88" hits="228" branch="False" />
+            <line number="89" hits="76" branch="False" />
+            <line number="13" hits="93" branch="False" />
+            <line number="14" hits="93" branch="False" />
+            <line number="16" hits="744" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="70" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="17" hits="279" branch="False" />
+            <line number="18" hits="2232" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="57" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="19" hits="837" branch="False" />
+            <line number="20" hits="837" branch="False" />
+            <line number="21" hits="837" branch="False" />
+            <line number="22" hits="279" branch="False" />
+            <line number="23" hits="93" branch="False" />
+          </lines>
+        </class>
+        <class name="XOGame.Models.GameState" filename="Models/GameState.cs" line-rate="0.8571" branch-rate="0.5" complexity="16">
+          <methods>
+            <method name="get_Status" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="11" hits="217" branch="False" />
+              </lines>
+            </method>
+            <method name="get_CurrentPlayer" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="12" hits="579" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Winner" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="13" hits="182" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Moves" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="14" hits="389" branch="False" />
+              </lines>
+            </method>
+            <method name="get_StartTime" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="15" hits="173" branch="False" />
+              </lines>
+            </method>
+            <method name="get_EndTime" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="16" hits="184" branch="False" />
+              </lines>
+            </method>
+            <method name="StartGame" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="32" hits="49" branch="False" />
+                <line number="33" hits="49" branch="False" />
+                <line number="34" hits="49" branch="False" />
+                <line number="35" hits="49" branch="False" />
+                <line number="36" hits="49" branch="False" />
+                <line number="37" hits="49" branch="False" />
+                <line number="38" hits="49" branch="False" />
+              </lines>
+            </method>
+            <method name="EndGame" signature="(XOGame.Models.GameStatus,XOGame.Models.Player)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="46" hits="9" branch="False" />
+                <line number="47" hits="9" branch="False" />
+                <line number="48" hits="9" branch="False" />
+                <line number="49" hits="9" branch="False" />
+                <line number="50" hits="9" branch="False" />
+              </lines>
+            </method>
+            <method name="SwitchPlayer" signature="()" line-rate="0" branch-rate="0" complexity="2">
+              <lines>
+                <line number="56" hits="0" branch="False" />
+                <line number="57" hits="0" branch="True" condition-coverage="0% (0/2)">
+                  <conditions>
+                    <condition number="12" type="jump" coverage="0%" />
+                  </conditions>
+                </line>
+                <line number="58" hits="0" branch="False" />
+                <line number="59" hits="0" branch="False" />
+                <line number="60" hits="0" branch="False" />
+                <line number="61" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name="AddMove" signature="(XOGame.Models.Move)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="68" hits="87" branch="False" />
+                <line number="69" hits="87" branch="False" />
+                <line number="70" hits="87" branch="False" />
+              </lines>
+            </method>
+            <method name="IsGameOver" signature="()" line-rate="1" branch-rate="1" complexity="2">
+              <lines>
+                <line number="77" hits="5" branch="False" />
+                <line number="78" hits="5" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="8" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="79" hits="5" branch="False" />
+              </lines>
+            </method>
+            <method name="GetDuration" signature="()" line-rate="1" branch-rate="0.5" complexity="2">
+              <lines>
+                <line number="86" hits="2" branch="False" />
+                <line number="87" hits="2" branch="True" condition-coverage="50% (1/2)">
+                  <conditions>
+                    <condition number="15" type="jump" coverage="50%" />
+                  </conditions>
+                </line>
+                <line number="88" hits="2" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="18" hits="119" branch="False" />
+                <line number="19" hits="119" branch="False" />
+                <line number="20" hits="119" branch="False" />
+                <line number="21" hits="119" branch="False" />
+                <line number="22" hits="119" branch="False" />
+                <line number="23" hits="119" branch="False" />
+                <line number="24" hits="119" branch="False" />
+                <line number="25" hits="119" branch="False" />
+                <line number="26" hits="119" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="11" hits="217" branch="False" />
+            <line number="12" hits="579" branch="False" />
+            <line number="13" hits="182" branch="False" />
+            <line number="14" hits="389" branch="False" />
+            <line number="15" hits="173" branch="False" />
+            <line number="16" hits="184" branch="False" />
+            <line number="32" hits="49" branch="False" />
+            <line number="33" hits="49" branch="False" />
+            <line number="34" hits="49" branch="False" />
+            <line number="35" hits="49" branch="False" />
+            <line number="36" hits="49" branch="False" />
+            <line number="37" hits="49" branch="False" />
+            <line number="38" hits="49" branch="False" />
+            <line number="46" hits="9" branch="False" />
+            <line number="47" hits="9" branch="False" />
+            <line number="48" hits="9" branch="False" />
+            <line number="49" hits="9" branch="False" />
+            <line number="50" hits="9" branch="False" />
+            <line number="56" hits="0" branch="False" />
+            <line number="57" hits="0" branch="True" condition-coverage="0% (0/2)">
+              <conditions>
+                <condition number="12" type="jump" coverage="0%" />
+              </conditions>
+            </line>
+            <line number="58" hits="0" branch="False" />
+            <line number="59" hits="0" branch="False" />
+            <line number="60" hits="0" branch="False" />
+            <line number="61" hits="0" branch="False" />
+            <line number="68" hits="87" branch="False" />
+            <line number="69" hits="87" branch="False" />
+            <line number="70" hits="87" branch="False" />
+            <line number="77" hits="5" branch="False" />
+            <line number="78" hits="5" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="8" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="79" hits="5" branch="False" />
+            <line number="86" hits="2" branch="False" />
+            <line number="87" hits="2" branch="True" condition-coverage="50% (1/2)">
+              <conditions>
+                <condition number="15" type="jump" coverage="50%" />
+              </conditions>
+            </line>
+            <line number="88" hits="2" branch="False" />
+            <line number="18" hits="119" branch="False" />
+            <line number="19" hits="119" branch="False" />
+            <line number="20" hits="119" branch="False" />
+            <line number="21" hits="119" branch="False" />
+            <line number="22" hits="119" branch="False" />
+            <line number="23" hits="119" branch="False" />
+            <line number="24" hits="119" branch="False" />
+            <line number="25" hits="119" branch="False" />
+            <line number="26" hits="119" branch="False" />
+          </lines>
+        </class>
+        <class name="XOGame.Models.Move" filename="Models/Move.cs" line-rate="1" branch-rate="1" complexity="12">
+          <methods>
+            <method name="get_Row" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="10" hits="14" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Column" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="11" hits="7" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Symbol" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="12" hits="1" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Timestamp" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="13" hits="1" branch="False" />
+              </lines>
+            </method>
+            <method name="IsValid" signature="()" line-rate="1" branch-rate="1" complexity="6">
+              <lines>
+                <line number="28" hits="7" branch="False" />
+                <line number="29" hits="7" branch="True" condition-coverage="100% (6/6)">
+                  <conditions>
+                    <condition number="8" type="jump" coverage="100%" />
+                    <condition number="17" type="jump" coverage="100%" />
+                    <condition number="26" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="30" hits="7" branch="False" />
+              </lines>
+            </method>
+            <method name="ToString" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="37" hits="1" branch="False" />
+                <line number="38" hits="1" branch="False" />
+                <line number="39" hits="1" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(System.Int32,System.Int32,System.Char)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="16" hits="96" branch="False" />
+                <line number="17" hits="96" branch="False" />
+                <line number="18" hits="96" branch="False" />
+                <line number="19" hits="96" branch="False" />
+                <line number="20" hits="96" branch="False" />
+                <line number="21" hits="96" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="10" hits="14" branch="False" />
+            <line number="11" hits="7" branch="False" />
+            <line number="12" hits="1" branch="False" />
+            <line number="13" hits="1" branch="False" />
+            <line number="28" hits="7" branch="False" />
+            <line number="29" hits="7" branch="True" condition-coverage="100% (6/6)">
+              <conditions>
+                <condition number="8" type="jump" coverage="100%" />
+                <condition number="17" type="jump" coverage="100%" />
+                <condition number="26" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="30" hits="7" branch="False" />
+            <line number="37" hits="1" branch="False" />
+            <line number="38" hits="1" branch="False" />
+            <line number="39" hits="1" branch="False" />
+            <line number="16" hits="96" branch="False" />
+            <line number="17" hits="96" branch="False" />
+            <line number="18" hits="96" branch="False" />
+            <line number="19" hits="96" branch="False" />
+            <line number="20" hits="96" branch="False" />
+            <line number="21" hits="96" branch="False" />
+          </lines>
+        </class>
+        <class name="XOGame.Models.MoveResult" filename="Models/MoveResult.cs" line-rate="0.6111" branch-rate="1" complexity="6">
+          <methods>
+            <method name="get_Success" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="10" hits="88" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Message" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="11" hits="160" branch="False" />
+              </lines>
+            </method>
+            <method name="get_IsGameOver" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="12" hits="84" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Winner" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="13" hits="85" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="15" hits="0" branch="False" />
+                <line number="16" hits="0" branch="False" />
+                <line number="17" hits="0" branch="False" />
+                <line number="18" hits="0" branch="False" />
+                <line number="19" hits="0" branch="False" />
+                <line number="20" hits="0" branch="False" />
+                <line number="21" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(System.Boolean,System.String,System.Boolean,XOGame.Models.Player)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="23" hits="79" branch="False" />
+                <line number="24" hits="79" branch="False" />
+                <line number="25" hits="79" branch="False" />
+                <line number="26" hits="79" branch="False" />
+                <line number="27" hits="79" branch="False" />
+                <line number="28" hits="79" branch="False" />
+                <line number="29" hits="79" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="10" hits="88" branch="False" />
+            <line number="11" hits="160" branch="False" />
+            <line number="12" hits="84" branch="False" />
+            <line number="13" hits="85" branch="False" />
+            <line number="15" hits="0" branch="False" />
+            <line number="16" hits="0" branch="False" />
+            <line number="17" hits="0" branch="False" />
+            <line number="18" hits="0" branch="False" />
+            <line number="19" hits="0" branch="False" />
+            <line number="20" hits="0" branch="False" />
+            <line number="21" hits="0" branch="False" />
+            <line number="23" hits="79" branch="False" />
+            <line number="24" hits="79" branch="False" />
+            <line number="25" hits="79" branch="False" />
+            <line number="26" hits="79" branch="False" />
+            <line number="27" hits="79" branch="False" />
+            <line number="28" hits="79" branch="False" />
+            <line number="29" hits="79" branch="False" />
+          </lines>
+        </class>
+        <class name="XOGame.Models.Player" filename="Models/Player.cs" line-rate="1" branch-rate="1" complexity="5">
+          <methods>
+            <method name="get_Symbol" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="10" hits="1250" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Name" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="11" hits="1039" branch="False" />
+              </lines>
+            </method>
+            <method name="get_IsActive" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="12" hits="352" branch="False" />
+              </lines>
+            </method>
+            <method name="SetActive" signature="(System.Boolean)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="26" hits="232" branch="False" />
+                <line number="27" hits="232" branch="False" />
+                <line number="28" hits="232" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(System.Char,System.String)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="14" hits="114" branch="False" />
+                <line number="15" hits="114" branch="False" />
+                <line number="16" hits="114" branch="False" />
+                <line number="17" hits="114" branch="False" />
+                <line number="18" hits="114" branch="False" />
+                <line number="19" hits="114" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="10" hits="1250" branch="False" />
+            <line number="11" hits="1039" branch="False" />
+            <line number="12" hits="352" branch="False" />
+            <line number="26" hits="232" branch="False" />
+            <line number="27" hits="232" branch="False" />
+            <line number="28" hits="232" branch="False" />
+            <line number="14" hits="114" branch="False" />
+            <line number="15" hits="114" branch="False" />
+            <line number="16" hits="114" branch="False" />
+            <line number="17" hits="114" branch="False" />
+            <line number="18" hits="114" branch="False" />
+            <line number="19" hits="114" branch="False" />
+          </lines>
+        </class>
+        <class name="XOGame.Models.ValidationResult" filename="Models/ValidationResult.cs" line-rate="0.5832999999999999" branch-rate="1" complexity="4">
+          <methods>
+            <method name="get_IsValid" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="10" hits="9250" branch="False" />
+              </lines>
+            </method>
+            <method name="get_ErrorMessage" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="11" hits="18282" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="()" line-rate="0" branch-rate="1" complexity="1">
+              <lines>
+                <line number="13" hits="0" branch="False" />
+                <line number="14" hits="0" branch="False" />
+                <line number="15" hits="0" branch="False" />
+                <line number="16" hits="0" branch="False" />
+                <line number="17" hits="0" branch="False" />
+              </lines>
+            </method>
+            <method name=".ctor" signature="(System.Boolean,System.String)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="19" hits="9125" branch="False" />
+                <line number="20" hits="9125" branch="False" />
+                <line number="21" hits="9125" branch="False" />
+                <line number="22" hits="9125" branch="False" />
+                <line number="23" hits="9125" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="10" hits="9250" branch="False" />
+            <line number="11" hits="18282" branch="False" />
+            <line number="13" hits="0" branch="False" />
+            <line number="14" hits="0" branch="False" />
+            <line number="15" hits="0" branch="False" />
+            <line number="16" hits="0" branch="False" />
+            <line number="17" hits="0" branch="False" />
+            <line number="19" hits="9125" branch="False" />
+            <line number="20" hits="9125" branch="False" />
+            <line number="21" hits="9125" branch="False" />
+            <line number="22" hits="9125" branch="False" />
+            <line number="23" hits="9125" branch="False" />
+          </lines>
+        </class>
+      </classes>
+    </package>
+  </packages>
+</coverage>

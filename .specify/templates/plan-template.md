@@ -31,7 +31,23 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+### Performance Requirements
+- [ ] Performance goals defined and measurable
+- [ ] Critical path analysis completed
+- [ ] Benchmarking strategy established
+- [ ] Memory usage targets specified
+
+### Testing Strategy
+- [ ] TDD approach documented
+- [ ] Unit test coverage plan (≥90%)
+- [ ] Performance test requirements
+- [ ] Test execution time targets (<5s for full suite)
+
+### Code Quality Gates
+- [ ] Code review process defined
+- [ ] Linting and formatting standards
+- [ ] Refactoring strategy planned
+- [ ] SOLID principles compliance
 
 ## Project Structure
 

@@ -113,3 +113,18 @@
 - **SC-002**: [Measurable metric, e.g., "System handles 1000 concurrent users without degradation"]
 - **SC-003**: [User satisfaction metric, e.g., "90% of users successfully complete primary task on first attempt"]
 - **SC-004**: [Business metric, e.g., "Reduce support tickets related to [X] by 50%"]
+
+### Performance Requirements *(mandatory)*
+
+- **PERF-001**: [Performance metric, e.g., "Critical functions execute in <1ms"]
+- **PERF-002**: [Performance metric, e.g., "Unit test suite completes in <5 seconds"]
+- **PERF-003**: [Performance metric, e.g., "Application startup time <2 seconds"]
+- **PERF-004**: [Performance metric, e.g., "Memory usage <100MB under normal load"]
+
+### Testing Requirements *(mandatory)*
+
+- **TEST-001**: Unit test coverage MUST be ≥90%
+- **TEST-002**: All tests MUST be deterministic and repeatable
+- **TEST-003**: Unit tests MUST execute in <1ms each
+- **TEST-004**: TDD approach MUST be followed for all features
+- **TEST-005**: Performance benchmarks MUST be included for critical paths

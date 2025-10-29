@@ -1,50 +1,98 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+Version change: 0.0.0 → 1.0.0
+Modified principles: N/A (new constitution)
+Added sections: Performance Standards, Testing Discipline, Code Quality
+Removed sections: N/A
+Templates requiring updates: ✅ plan-template.md, ✅ spec-template.md, ✅ tasks-template.md
+Follow-up TODOs: None
+-->
+
+# XO Game Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Test-Driven Development (NON-NEGOTIABLE)
+Every feature MUST follow TDD: Write failing test → Implement minimal code → Refactor. Red-Green-Refactor cycle is mandatory. No production code without corresponding tests. Tests must be written FIRST, fail initially, then pass after implementation.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Performance-First Architecture
+Code MUST be optimized for speed and efficiency. Performance considerations are not afterthoughts but primary design constraints. All algorithms must be analyzed for time/space complexity. Profiling and benchmarking are mandatory for critical paths.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Unit Testing Excellence
+Every function, method, and class MUST have comprehensive unit tests. Test coverage minimum 90%. Tests must be fast (<1ms per test), isolated, and deterministic. Mock external dependencies. Tests must be readable and maintainable.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Code Quality Standards
+Code MUST be clean, readable, and maintainable. Follow SOLID principles. Use meaningful names. Keep functions small and focused. Eliminate code duplication. Regular refactoring is mandatory, not optional.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Continuous Integration
+All code changes MUST pass automated tests before integration. Build pipeline must include linting, testing, and performance checks. No broken builds are acceptable. Fast feedback loops are essential.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Performance Standards
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### Speed Requirements
+- Unit tests must complete in <5 seconds for entire suite
+- Critical functions must execute in <1ms
+- Application startup time <2 seconds
+- Memory usage must be optimized and monitored
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### Performance Monitoring
+- Benchmark critical paths regularly
+- Profile code for bottlenecks
+- Monitor memory usage and garbage collection
+- Track performance regression in CI/CD
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Testing Discipline
+
+### Test Categories
+- **Unit Tests**: Test individual components in isolation
+- **Integration Tests**: Test component interactions
+- **Performance Tests**: Validate speed and resource usage
+- **Contract Tests**: Ensure API compatibility
+
+### Test Requirements
+- Tests must be deterministic and repeatable
+- No external dependencies in unit tests
+- Fast execution (<1ms per unit test)
+- Clear test names describing behavior
+- One assertion per test when possible
+
+## Code Quality Gates
+
+### Mandatory Checks
+- All tests must pass
+- Code coverage ≥90%
+- No linting errors
+- Performance benchmarks must not regress
+- Code review required for all changes
+
+### Refactoring Standards
+- Regular refactoring sessions
+- Eliminate technical debt immediately
+- Keep code DRY (Don't Repeat Yourself)
+- Maintain single responsibility principle
+
+## Development Workflow
+
+### TDD Process
+1. Write failing test
+2. Implement minimal code to pass
+3. Refactor while keeping tests green
+4. Repeat cycle
+
+### Code Review Requirements
+- All code must be reviewed
+- Performance impact must be assessed
+- Test coverage must be verified
+- Code quality standards must be met
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other development practices. Amendments require:
+- Documentation of the change
+- Approval from technical lead
+- Migration plan for existing code
+- Updated templates and processes
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+All PRs and reviews must verify compliance with these principles. Complexity must be justified with performance or maintainability benefits. Use `.specify/templates/` for runtime development guidance.
+
+**Version**: 1.0.0 | **Ratified**: 2025-01-27 | **Last Amended**: 2025-01-27

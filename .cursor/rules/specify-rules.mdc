@@ -1,0 +1,32 @@
+# xo_game Development Guidelines
+
+Auto-generated from all feature plans. Last updated: 2025-10-25
+
+## Active Technologies
+- C# 13.0 (.NET 9.0) + XUnit (testing framework), System.Console (console I/O) (001-console-tic-tac-toe)
+- N/A (in-memory game state) (001-console-tic-tac-toe)
+
+- C# 12.0 (.NET 8.0) + XUnit (testing framework), System.Console (console I/O) (001-console-tic-tac-toe)
+
+## Project Structure
+
+```text
+src/
+tests/
+```
+
+## Commands
+
+# Add commands for C# 12.0 (.NET 8.0)
+
+## Code Style
+
+C# 12.0 (.NET 8.0): Follow standard conventions
+
+## Recent Changes
+- 001-console-tic-tac-toe: Added C# 13.0 (.NET 9.0) + XUnit (testing framework), System.Console (console I/O)
+
+- 001-console-tic-tac-toe: Added C# 12.0 (.NET 8.0) + XUnit (testing framework), System.Console (console I/O)
+
+<!-- MANUAL ADDITIONS START -->
+<!-- MANUAL ADDITIONS END -->
